@@ -1,9 +1,9 @@
 Due date: 17 Sep 2024 (W38-2)
+
 Today: 1 Aug (W31-4)
 
 - General writing quality revisions
     - Better articutale what exactly is our novelty and contribution
-
 
 - Novelty/claims
     - Cache sharing between volumes - both in terms of storage pooling and shared objects
@@ -14,7 +14,6 @@ Today: 1 Aug (W31-4)
     - Reduced networking demand
     - Separate out the endurance requirement for write logs
 
-
 - Run experiments on new hardware
     - random read/write on small/large cache
     - ranod read/write scaled to multiple clients
@@ -22,7 +21,6 @@ Today: 1 Aug (W31-4)
     - really sketchy numbers about backend cpu utilisation
     - bare-metal?
     - alibaba trace replay
-
 
 - These numbers are comparing:
     - LSVD
