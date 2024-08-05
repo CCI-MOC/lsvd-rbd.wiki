@@ -14,7 +14,7 @@ Today: 1 Aug (W31-4)
     - Reduced networking demand
     - Separate out the endurance requirement for write logs
 
-- Run experiments on new hardware
+- Run experiments on new hardware (not final, just list of what we might want to run)
     - random read/write on small/large cache
     - ranod read/write scaled to multiple clients
     - VM boot times with and without optimisation
@@ -29,8 +29,14 @@ Today: 1 Aug (W31-4)
     - Tentative: Longhorn mounted over iSCSI
     - Tentative: Mayastore over NVMF
 
+Plan for Alibaba trace replay:
+
+- Select a target nominal total disk sizes at roughly 10-20TB
+- Target IOPS at 100-200k
+- Probable architecture: one fio process per virtual disk
+
 Actions required:
 
 - Clean up the list of claims
 - Determine concretely the targets of our comparisons
-- From there, determine 
+- From there, determine
