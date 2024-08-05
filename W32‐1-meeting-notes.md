@@ -37,6 +37,14 @@ Plan for Alibaba trace replay:
 
 Actions required:
 
-- Clean up the list of claims
-- Determine concretely the targets of our comparisons
-- From there, determine
+- Isaac
+    - Set up RPC for LSVD
+    - Clean up the list of claims
+    - Determine concretely the targets of our comparisons
+    - From there, determine
+- Kristi/timo
+    - Setup test cluster
+    - Setup nvmf gateway + fio clients
+- Sumatra
+    - Convert block traces into fio format
+    - Figure out access to the nodes
